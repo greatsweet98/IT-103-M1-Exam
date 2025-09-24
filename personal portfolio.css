@@ -1,0 +1,155 @@
+.background {
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: url(https://plus.unsplash.com/premium_photo-1689518469157-e249bd4083dd?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8YWJzdHJhY3QlMjBwYWludGluZ3xlbnwwfHwwfHx8MA%3D%3D);
+    filter: brightness(1.175);
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    z-index: -1;
+}
+
+.webpagetitle {
+  text-align: center;
+  font-size: 50px;
+  font-family: 'Papyrus', fantasy;
+  color: rgb(105, 107, 0);
+}
+
+.academicinfo {
+  text-align: center;
+  font-family: Helvetica, sans-serif;
+  font-size: 15px;
+  color: rgb(196, 92, 7);
+  text-decoration: underline;
+}
+
+.card-container5 {
+  background: none;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.card-container5>div {
+  text-align: justify;
+  padding: 5px;
+}
+
+.introparagraph {
+  text-align: justify;
+  font-size: 21px;
+  font-family: 'Brush Script MT';
+  color: rgb(0, 0, 0);
+}
+
+.skillslist {
+  font-family: 'Garamond', serif;
+  color: rgb(108, 59, 2);
+  font-weight: bold;
+  font-size: 22.25px;
+}
+
+.cardheadtext {
+    margin-left: 0px;
+    padding: 10px;
+    text-align: left;
+    color: yellow;
+    font-size: 27px;
+    font-family: 'Trebuchet MS', sans-serif;
+}
+
+.carddesctext {
+    margin-left: 10px;
+}
+
+.cardheadtext2 {
+    text-align: center;
+    padding: 10px;
+    font-family: 'Arial', sans-serif;
+    color: rgb(133, 99, 48);
+    text-decoration: underline;
+}
+
+.card-container2 {
+  background: url(https://images.unsplash.com/photo-1673347765440-ce248bebc94d?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8YmxhY2slMjBhYnN0cmFjdHxlbnwwfHwwfHx8MA%3D%3D);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter: brightness(0.9);
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.card-container2>div {
+  margin-top: 0px;
+  margin-left: 10px;
+  margin-bottom: 0px;
+  margin-right: 0px;
+  justify-content: center;
+  align-items: center;
+  padding: 0px;
+  filter: brightness(1.1);
+  display: block;
+}
+
+.card-container3 {
+  background: url(https://wallpapers.com/images/hd/bulletin-board-background-1899-x-1266-uf82bc2fujbmkuln.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+}
+
+.card-container3>div {
+  font-family:'Segoe UI', sans-serif;
+  margin: 20px auto;
+  background: url(https://static.vecteezy.com/system/resources/thumbnails/036/159/860/small/old-paper-texture-vintage-background-photo.jpg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: rgb(105, 31, 10);
+  width: 400px;
+  margin: 6px;
+  text-align: center;
+  padding: 15px;
+}
+
+.card-container9 {
+  background: url("https://www.creativefabrica.com/wp-content/uploads/2021/07/12/Dark-wood-texture-Graphics-14584990-1-1-580x386.jpg");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  filter: brightness(1.1);
+}
+
+.card-container9>div {
+  margin-top: 0px;
+  margin-left: 0px;
+  margin-bottom: 0px;
+  margin-right: 0px;
+  font-family: Arial, sans-serif;
+  font-size: 12.5px;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 1230px;
+  height: 20px;
+  text-align: center;
+  padding: 7.5px;
+  filter: brightness(0.9);
+}
+
+.socials img {
+  width: 13.75px;
+  height: auto;
+}
+
+#tagline {
+  text-align: center;
+  color: rgb(159, 159, 23);
+}
